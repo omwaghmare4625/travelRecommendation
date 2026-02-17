@@ -1,0 +1,166 @@
+.navbar {
+       display:flex;
+       justify-content: space-between;
+       align-items: center;
+       padding:10px 20px;
+}
+.nav-links a:hover{
+    color: rgb(87, 246, 246);
+}
+
+.nav-links a{
+    color:black;
+    margin-left:50px;
+    transition:0.3s
+}
+
+.introduction{
+    margin-left:300px;
+    margin-top:200px;
+}
+
+
+.introduction p{
+    width:400px;
+    font-size:30px;
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:30px;
+    background:rgba(0,0,0,0.3);
+    width:600px;
+    color:rgb(87, 246, 246)
+}
+.introduction h1{
+    backdrop-filter:blur(8px);
+    border-radius:20px;
+    padding:20px;
+    background:rgba(0,0,0,0.2);
+    width:600px;
+    color:rgba(55, 84, 211, 0.784)
+}
+body{
+    background-image:url(images/backgroundimage2.avif);
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    min-height:100vh;
+    overflow-x:auto;
+    margin:0;
+    padding:0;
+}
+
+.about1 h1{
+    margin-left:175px;
+    margin-top:90px;
+    color:rgb(32, 104, 220);
+    font-weight:bolder;
+}
+.about1 p{
+    margin-left:75px;
+    width:600px;
+    font-size:150%;
+    color:rgb(240, 242, 245);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:30px;
+    background:rgba(0,0,0,0.3);
+}
+
+.about2{
+    margin-left:700px;
+    color:rgb(32, 104, 220);
+    font-weight:bolder;
+}
+.team-members{
+    width:500px;
+    font-size:20px;
+    border-radius:20px;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(8px);
+    padding:20px;
+    
+}
+
+.team-members h3{
+    color:rgb(114, 213, 228);
+
+}
+
+.team-members p{
+    width:400px;
+    color: #76beee;
+}
+.team-members button{ 
+  margin-top: 10px;
+  padding: 8px 18px;
+  background: #3b4cca;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  width: fit-content;
+  transition:0.5s;
+}
+
+.team-container{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+}
+
+
+.contact1{
+    margin-left:200px;
+    margin-top:300px;
+    display:flex;
+    gap:90px;
+}
+
+.contact1 h1{
+    font-size:80px;
+    color:rgb(16, 153, 130)
+}
+
+.contact-form{
+    padding:20px;
+    backdrop-filter:blur(8px);
+    border-radius:20px;
+    width:500px;
+    background:rgba(0,0,0,0.3);
+}
+
+.contact-form input,textarea{
+    width:80%;
+    padding:10px;
+    background-color:rgba(0,0,0,0.3);
+}
+
+.contact-form button{
+    margin-top:10px;
+    padding:10px 20px;
+    background-color:#3b4cca;
+    color:white;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    width:100%;
+}
+
+
+#results{
+    display:flex;
+    gap:60px;
+    padding:20px;
+    max-width:1000px;
+    flex-wrap:wrap;
+}
+
+.card {
+    width: 280px;
+    padding: 20px;
+    background: rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    color: rgb(14, 126, 191);
+    transition: 0.3s ease;
+}

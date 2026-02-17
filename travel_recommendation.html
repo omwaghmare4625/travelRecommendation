@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Travel Bloom</title>
+        <link rel="stylesheet" href="travel_recommendation.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="nav-links">
+                <a href="travel_recommendation.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="search" placeholder="Sydney-Australia">
+                <button onclick="search()">Search</button>
+                <button onclick="resetsearch()">Reset</button>
+            </div>
+        </nav>
+        <div class="introduction">
+            <h1>
+                EXPLORE <br><br>
+                DISCOVER <br><br>
+                TRAVEL <br><br>
+            </h1>
+            <p>Travel beyond boundaries and experience the beauty of the world. 
+                Discover unique cultures, breathtaking landscapes, and unforgettable journeys 
+                that turn your travel dreams into reality.
+            </p>
+
+        </div>
+        <div id="results"></div>
+        <script src="travel_recommendation.js"></script>
+    </body>
+</html>
